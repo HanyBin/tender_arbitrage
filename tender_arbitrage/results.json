@@ -1,0 +1,847 @@
+[
+  {
+    "tender_id": "0888600001026000033",
+    "tender_name": "Поставка фонарей-прожекторов аккумуляторных",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0888600001026000033",
+    "tender_total": 15602.9,
+    "items": [
+      {
+        "name": "Фонари электрические переносные, работающие от батарей сухих элементов, аккумуляторов, магнето",
+        "quantity": 2.0,
+        "unit": "Штука",
+        "unit_price_tender": 7801.45,
+        "total_tender": 15602.9,
+        "market_price": 92.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%BE%D1%81%D0%BD%D1%8B%D0%B5%2C%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D0%B5%20%D0%B1%D0%B0%D1%82%D0%B0%D1%80%D0%B5%D0%B9&how=aprice",
+        "profit_pct": 8379.8
+      }
+    ],
+    "profit_pct": 8379.8
+  },
+  {
+    "tender_id": "0322200005226000284",
+    "tender_name": "Поставка лекарственного препарата для медицинского применения Амоксициллин",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/zk20/view/common-info.html?regNumber=0322200005226000284",
+    "tender_total": 12352.0,
+    "items": [
+      {
+        "name": "лекарственного препарата медицинского применения Амоксициллин",
+        "quantity": 1.0,
+        "unit": "шт",
+        "unit_price_tender": 12352.0,
+        "total_tender": 12352.0,
+        "market_price": 78.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%B0%20%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%90%D0%BC%D0%BE%D0%BA%D1%81%D0%B8%D1%86%D0%B8%D0%BB%D0%BB%D0%B8%D0%BD&how=aprice",
+        "profit_pct": 15735.9
+      }
+    ],
+    "profit_pct": 15735.9
+  },
+  {
+    "tender_id": "0322200001226001136",
+    "tender_name": "Поставка ванны моечной для пищеблока",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/zk20/view/common-info.html?regNumber=0322200001226001136",
+    "tender_total": 39771.33,
+    "items": [
+      {
+        "name": "Ванна моечная для пищеблока",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 39771.33,
+        "total_tender": 39771.33,
+        "market_price": 3068.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%92%D0%B0%D0%BD%D0%BD%D0%B0%20%D0%BC%D0%BE%D0%B5%D1%87%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B8%D1%89%D0%B5%D0%B1%D0%BB%D0%BE%D0%BA%D0%B0&how=aprice",
+        "profit_pct": 1196.3
+      }
+    ],
+    "profit_pct": 1196.3
+  },
+  {
+    "tender_id": "0322300007026000312",
+    "tender_name": "Поставка лекарственного препарата для медицинского применения Пирацетам",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/zk20/view/common-info.html?regNumber=0322300007026000312",
+    "tender_total": 35100.0,
+    "items": [
+      {
+        "name": "лекарственного препарата медицинского применения Пирацетам",
+        "quantity": 1.0,
+        "unit": "шт",
+        "unit_price_tender": 35100.0,
+        "total_tender": 35100.0,
+        "market_price": 107.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%B0%20%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%9F%D0%B8%D1%80%D0%B0%D1%86%D0%B5%D1%82%D0%B0%D0%BC&how=aprice",
+        "profit_pct": 32703.7
+      }
+    ],
+    "profit_pct": 32703.7
+  },
+  {
+    "tender_id": "0338100002726000012",
+    "tender_name": "Поставка расходных материалов для офисной техники",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/zk20/view/common-info.html?regNumber=0338100002726000012",
+    "tender_total": 94550.0,
+    "items": [
+      {
+        "name": "Картридж для электрографических печатающих устройств",
+        "quantity": 16.0,
+        "unit": "Штука",
+        "unit_price_tender": 3050.0,
+        "total_tender": 48800.0,
+        "market_price": 83.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9A%D0%B0%D1%80%D1%82%D1%80%D0%B8%D0%B4%D0%B6%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D1%85%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2&how=aprice",
+        "profit_pct": 3574.7
+      },
+      {
+        "name": "Картридж для электрографических печатающих устройств",
+        "quantity": 15.0,
+        "unit": "Штука",
+        "unit_price_tender": 3050.0,
+        "total_tender": 45750.0,
+        "market_price": 113.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9A%D0%B0%D1%80%D1%82%D1%80%D0%B8%D0%B4%D0%B6%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D1%85%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2&how=aprice",
+        "profit_pct": 2599.1
+      }
+    ],
+    "profit_pct": 3027.7
+  },
+  {
+    "tender_id": "0362200057126000022",
+    "tender_name": "Поставка продуктов питания (колбасные изделия)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0362200057126000022",
+    "tender_total": 24767.4,
+    "items": [
+      {
+        "name": "Изделия колбасные вареные для детского питания",
+        "quantity": 8.0,
+        "unit": "Килограмм",
+        "unit_price_tender": 380.3,
+        "total_tender": 3042.4,
+        "market_price": 130.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%98%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F%20%D0%BA%D0%BE%D0%BB%D0%B1%D0%B0%D1%81%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%B0%D1%80%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F&how=aprice",
+        "profit_pct": 192.5
+      },
+      {
+        "name": "Изделия колбасные вареные для детского питания",
+        "quantity": 55.0,
+        "unit": "Килограмм",
+        "unit_price_tender": 395.0,
+        "total_tender": 21725.0,
+        "market_price": 130.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%98%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%8F%20%D0%BA%D0%BE%D0%BB%D0%B1%D0%B0%D1%81%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%B0%D1%80%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F&how=aprice",
+        "profit_pct": 203.8
+      }
+    ],
+    "profit_pct": 202.4
+  },
+  {
+    "tender_id": "0351100002926000884",
+    "tender_name": "Поставка товаров (гель для увлажнения пальцев)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0351100002926000884",
+    "tender_total": 2842.83,
+    "items": [
+      {
+        "name": "Гель для увлажнения пальцев",
+        "quantity": 27.0,
+        "unit": "Штука",
+        "unit_price_tender": 105.29,
+        "total_tender": 2842.8300000000004,
+        "market_price": 58.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%93%D0%B5%D0%BB%D1%8C%20%D1%83%D0%B2%D0%BB%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BF%D0%B0%D0%BB%D1%8C%D1%86%D0%B5%D0%B2&how=aprice",
+        "profit_pct": 81.5
+      }
+    ],
+    "profit_pct": 81.5
+  },
+  {
+    "tender_id": "0356500002326000189",
+    "tender_name": "Поставка лекарственных препаратов для медицинского применения (Тиамин, пиридоксин, цианокобаламин, пирацетам, ацикловир, калия йодид)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0356500002326000189",
+    "tender_total": 19221.45,
+    "items": [
+      {
+        "name": "лекарственных препарато медицинского применения (Тиамин,",
+        "quantity": 1.0,
+        "unit": "шт",
+        "unit_price_tender": 19221.45,
+        "total_tender": 19221.45,
+        "market_price": 71.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BE%20%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%20%28%D0%A2%D0%B8%D0%B0%D0%BC%D0%B8%D0%BD%2C&how=aprice",
+        "profit_pct": 26972.5
+      }
+    ],
+    "profit_pct": 26972.5
+  },
+  {
+    "tender_id": "0122100001026000017",
+    "tender_name": "Поставка насоса дренажного",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/zk20/view/common-info.html?regNumber=0122100001026000017",
+    "tender_total": 4232.0,
+    "items": [
+      {
+        "name": "Насос дренажный",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 4232.0,
+        "total_tender": 4232.0,
+        "market_price": 452.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9D%D0%B0%D1%81%D0%BE%D1%81%20%D0%B4%D1%80%D0%B5%D0%BD%D0%B0%D0%B6%D0%BD%D1%8B%D0%B9&how=aprice",
+        "profit_pct": 836.3
+      }
+    ],
+    "profit_pct": 836.3
+  },
+  {
+    "tender_id": "0348300363026000011",
+    "tender_name": "Поставка материалов для зуботехнической лаборатории (лот 3)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0348300363026000011",
+    "tender_total": 27474.0,
+    "items": [
+      {
+        "name": "Порошок абразивный стоматологический",
+        "quantity": 20.0,
+        "unit": "Штука",
+        "unit_price_tender": 750.0,
+        "total_tender": 15000.0,
+        "market_price": 103.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9F%D0%BE%D1%80%D0%BE%D1%88%D0%BE%D0%BA%20%D0%B0%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D1%81%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9&how=aprice",
+        "profit_pct": 628.2
+      },
+      {
+        "name": "Порошок абразивный стоматологический",
+        "quantity": 4.0,
+        "unit": "Штука",
+        "unit_price_tender": 3118.5,
+        "total_tender": 12474.0,
+        "market_price": 103.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9F%D0%BE%D1%80%D0%BE%D1%88%D0%BE%D0%BA%20%D0%B0%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D1%81%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9&how=aprice",
+        "profit_pct": 2927.7
+      }
+    ],
+    "profit_pct": 1011.4
+  },
+  {
+    "tender_id": "0317100031526000041",
+    "tender_name": "Поставка расходного материала (аптечки)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0317100031526000041",
+    "tender_total": 32896.5,
+    "items": [
+      {
+        "name": "Рулон марлевый тканый",
+        "quantity": 25.0,
+        "unit": "Штука",
+        "unit_price_tender": 19.77,
+        "total_tender": 494.25,
+        "market_price": 119.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%83%D0%BB%D0%BE%D0%BD%20%D0%BC%D0%B0%D1%80%D0%BB%D0%B5%D0%B2%D1%8B%D0%B9%20%D1%82%D0%BA%D0%B0%D0%BD%D1%8B%D0%B9&how=aprice",
+        "profit_pct": -83.4
+      },
+      {
+        "name": "Рулон марлевый тканый",
+        "quantity": 25.0,
+        "unit": "Штука",
+        "unit_price_tender": 21.43,
+        "total_tender": 535.75,
+        "market_price": 119.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%83%D0%BB%D0%BE%D0%BD%20%D0%BC%D0%B0%D1%80%D0%BB%D0%B5%D0%B2%D1%8B%D0%B9%20%D1%82%D0%BA%D0%B0%D0%BD%D1%8B%D0%B9&how=aprice",
+        "profit_pct": -82.0
+      },
+      {
+        "name": "Пакеты перевязочные медицинские",
+        "quantity": 50.0,
+        "unit": "Штука",
+        "unit_price_tender": 72.0,
+        "total_tender": 3600.0,
+        "market_price": 168.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9F%D0%B0%D0%BA%D0%B5%D1%82%D1%8B%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%B7%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5&how=aprice",
+        "profit_pct": -57.1
+      },
+      {
+        "name": "Салфетка антисептическая",
+        "quantity": 50.0,
+        "unit": "Штука",
+        "unit_price_tender": 381.33,
+        "total_tender": 19066.5,
+        "market_price": 7.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A1%D0%B0%D0%BB%D1%84%D0%B5%D1%82%D0%BA%D0%B0%20%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B5%D0%BF%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F&how=aprice",
+        "profit_pct": 5347.6
+      },
+      {
+        "name": "Губка гемостатическая компрессионная для наружного применения",
+        "quantity": 50.0,
+        "unit": "Штука",
+        "unit_price_tender": 184.0,
+        "total_tender": 9200.0,
+        "market_price": 70.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%93%D1%83%D0%B1%D0%BA%D0%B0%20%D0%B3%D0%B5%D0%BC%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BC%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F&how=aprice",
+        "profit_pct": 162.9
+      }
+    ],
+    "profit_pct": 80.8
+  },
+  {
+    "tender_id": "0317100031526000040",
+    "tender_name": "Поставка расходного материала (перевязка)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0317100031526000040",
+    "tender_total": 34667.5,
+    "items": [
+      {
+        "name": "Вата",
+        "quantity": 250.0,
+        "unit": "Штука",
+        "unit_price_tender": 138.67,
+        "total_tender": 34667.5,
+        "market_price": 27.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%92%D0%B0%D1%82%D0%B0&how=aprice",
+        "profit_pct": 413.6
+      }
+    ],
+    "profit_pct": 413.6
+  },
+  {
+    "tender_id": "0317100031526000039",
+    "tender_name": "Поставка расходного материала (аптечки)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0317100031526000039",
+    "tender_total": 3133.25,
+    "items": [
+      {
+        "name": "Вата",
+        "quantity": 25.0,
+        "unit": "Штука",
+        "unit_price_tender": 40.33,
+        "total_tender": 1008.25,
+        "market_price": 27.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%92%D0%B0%D1%82%D0%B0&how=aprice",
+        "profit_pct": 49.4
+      },
+      {
+        "name": "Вата",
+        "quantity": 25.0,
+        "unit": "Штука",
+        "unit_price_tender": 45.4,
+        "total_tender": 1135.0,
+        "market_price": 27.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%92%D0%B0%D1%82%D0%B0&how=aprice",
+        "profit_pct": 68.1
+      },
+      {
+        "name": "Салфетка марлевая тканая",
+        "quantity": 50.0,
+        "unit": "Штука",
+        "unit_price_tender": 19.8,
+        "total_tender": 990.0,
+        "market_price": 21.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A1%D0%B0%D0%BB%D1%84%D0%B5%D1%82%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%80%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F%20%D1%82%D0%BA%D0%B0%D0%BD%D0%B0%D1%8F&how=aprice",
+        "profit_pct": -5.7
+      }
+    ],
+    "profit_pct": 30.6
+  },
+  {
+    "tender_id": "0317100031526000038",
+    "tender_name": "Поставка расходного материала (перевязка)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0317100031526000038",
+    "tender_total": 25965.0,
+    "items": [
+      {
+        "name": "Рулон марлевый тканый",
+        "quantity": 3.0,
+        "unit": "Штука",
+        "unit_price_tender": 169.0,
+        "total_tender": 507.0,
+        "market_price": 119.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%83%D0%BB%D0%BE%D0%BD%20%D0%BC%D0%B0%D1%80%D0%BB%D0%B5%D0%B2%D1%8B%D0%B9%20%D1%82%D0%BA%D0%B0%D0%BD%D1%8B%D0%B9&how=aprice",
+        "profit_pct": 42.0
+      },
+      {
+        "name": "Лейкопластырь для соединения краев ран",
+        "quantity": 600.0,
+        "unit": "Штука",
+        "unit_price_tender": 42.43,
+        "total_tender": 25458.0,
+        "market_price": 13.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9B%D0%B5%D0%B9%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C%20%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BA%D1%80%D0%B0%D0%B5%20%D1%80%D0%B0%D0%BD&how=aprice",
+        "profit_pct": 226.4
+      }
+    ],
+    "profit_pct": 218.3
+  },
+  {
+    "tender_id": "0311200003026000143",
+    "tender_name": "Поставка запасных частей для автомобиля Audi",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0311200003026000143",
+    "tender_total": 38921.0,
+    "items": [
+      {
+        "name": "Рычаг пер.подв. нижний R",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 10629.0,
+        "total_tender": 10629.0,
+        "market_price": 466.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%B5%D1%80.%D0%BF%D0%BE%D0%B4%D0%B2.%20%D0%BD%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9&how=aprice",
+        "profit_pct": 2180.9
+      },
+      {
+        "name": "Рычаг передний",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 3203.0,
+        "total_tender": 3203.0,
+        "market_price": 152.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9&how=aprice",
+        "profit_pct": 2007.2
+      },
+      {
+        "name": "Рычаг передний L",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 3203.0,
+        "total_tender": 3203.0,
+        "market_price": 325.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9&how=aprice",
+        "profit_pct": 885.5
+      },
+      {
+        "name": "Рычаг передний R",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 3203.0,
+        "total_tender": 3203.0,
+        "market_price": 152.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9&how=aprice",
+        "profit_pct": 2007.2
+      },
+      {
+        "name": "Рычаг передний левый",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 10629.0,
+        "total_tender": 10629.0,
+        "market_price": 515.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%BB%D0%B5%D0%B2%D1%8B%D0%B9&how=aprice",
+        "profit_pct": 1963.9
+      },
+      {
+        "name": "Рычаг подвески LH",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 2340.0,
+        "total_tender": 2340.0,
+        "market_price": 176.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D1%81%D0%BA%D0%B8&how=aprice",
+        "profit_pct": 1229.5
+      },
+      {
+        "name": "Шаровая опора",
+        "quantity": 2.0,
+        "unit": "Штука",
+        "unit_price_tender": 2857.0,
+        "total_tender": 5714.0,
+        "market_price": 144.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A8%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BE%D0%BF%D0%BE%D1%80%D0%B0&how=aprice",
+        "profit_pct": 1884.0
+      }
+    ],
+    "profit_pct": 1776.6
+  },
+  {
+    "tender_id": "0311200003026000144",
+    "tender_name": "Поставка запасных частей для автомобилей Volkswagen",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0311200003026000144",
+    "tender_total": 25811.24,
+    "items": [
+      {
+        "name": "Ремонтный комплект тормозного суппорта",
+        "quantity": 2.0,
+        "unit": "Штука",
+        "unit_price_tender": 245.62,
+        "total_tender": 491.24,
+        "market_price": 99.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%20%D1%82%D0%BE%D1%80%D0%BC%D0%BE%D0%B7%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%83%D0%BF%D0%BF%D0%BE%D1%80%D1%82%D0%B0&how=aprice",
+        "profit_pct": 148.1
+      },
+      {
+        "name": "Рычаг поперечный передний левый",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 12660.0,
+        "total_tender": 12660.0,
+        "market_price": 515.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%BB%D0%B5%D0%B2%D1%8B%D0%B9&how=aprice",
+        "profit_pct": 2358.3
+      },
+      {
+        "name": "Рычаг поперечный передний правый",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 12660.0,
+        "total_tender": 12660.0,
+        "market_price": 282.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A0%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9%20%D0%BF%D1%80%D0%B0%D0%B2%D1%8B%D0%B9&how=aprice",
+        "profit_pct": 4389.4
+      }
+    ],
+    "profit_pct": 2494.1
+  },
+  {
+    "tender_id": "0311200003026000145",
+    "tender_name": "Поставка запасных частей для автомобиля BMW",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0311200003026000145",
+    "tender_total": 33494.0,
+    "items": [
+      {
+        "name": "Нижний поперечный рычаг подвески с резинометаллическим шарниром левый",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 12681.0,
+        "total_tender": 12681.0,
+        "market_price": 198.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9%20%D1%80%D1%8B%D1%87%D0%B0%D0%B3%20%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D1%81%D0%BA%D0%B8%20%D1%80%D0%B5%D0%B7%D0%B8%D0%BD%D0%BE%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC&how=aprice",
+        "profit_pct": 6304.5
+      },
+      {
+        "name": "Опора шаровая нижняя передней подвески",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 4655.0,
+        "total_tender": 4655.0,
+        "market_price": 144.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9E%D0%BF%D0%BE%D1%80%D0%B0%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BD%D0%B8%D0%B6%D0%BD%D1%8F%D1%8F%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B2%D0%B5%D1%81%D0%BA%D0%B8&how=aprice",
+        "profit_pct": 3132.6
+      },
+      {
+        "name": "Тяга с гидравлической опорой",
+        "quantity": 3.0,
+        "unit": "Штука",
+        "unit_price_tender": 5386.0,
+        "total_tender": 16158.0,
+        "market_price": 86.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A2%D1%8F%D0%B3%D0%B0%20%D0%B3%D0%B8%D0%B4%D1%80%D0%B0%D0%B2%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%BF%D0%BE%D1%80%D0%BE%D0%B9&how=aprice",
+        "profit_pct": 6162.8
+      }
+    ],
+    "profit_pct": 5482.3
+  },
+  {
+    "tender_id": "0317100031526000044",
+    "tender_name": "Поставка реагентов для бактериологической лаборатории",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0317100031526000044",
+    "tender_total": 64453.64,
+    "items": [
+      {
+        "name": "Среды готовые питательные для выращивания микроорганизмов",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 2118.33,
+        "total_tender": 2118.33,
+        "market_price": 145.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A1%D1%80%D0%B5%D0%B4%D1%8B%20%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%B2%D1%8B%D1%80%D0%B0%D1%89%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC%D0%BE%D0%B2&how=aprice",
+        "profit_pct": 1360.9
+      },
+      {
+        "name": "Питательный агар питательная среда ИВД",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 2512.0,
+        "total_tender": 2512.0,
+        "market_price": 220.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9F%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B0%D0%B3%D0%B0%D1%80%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D0%B0%20%D0%98%D0%92%D0%94&how=aprice",
+        "profit_pct": 1041.8
+      },
+      {
+        "name": "Агар для Escherichia coli питательная среда ИВД",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 4782.0,
+        "total_tender": 4782.0,
+        "market_price": 459.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20Escherichia%20coli%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D0%B0&how=aprice",
+        "profit_pct": 941.8
+      },
+      {
+        "name": "Агар для Enterobacteriaceae питательная среда ИВД",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 2224.0,
+        "total_tender": 2224.0,
+        "market_price": 538.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20Enterobacteriaceae%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D0%B0%20%D0%98%D0%92%D0%94&how=aprice",
+        "profit_pct": 313.4
+      },
+      {
+        "name": "Агар дифференциальная/селективная питательная среда ИВД",
+        "quantity": 5.0,
+        "unit": "Штука",
+        "unit_price_tender": 2153.33,
+        "total_tender": 10766.65,
+        "market_price": 539.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20%D0%B4%D0%B8%D1%84%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F/%D1%81%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D0%B0%20%D0%98%D0%92%D0%94&how=aprice",
+        "profit_pct": 299.5
+      },
+      {
+        "name": "Агар дифференциальная/селективная питательная среда ИВД",
+        "quantity": 4.0,
+        "unit": "Штука",
+        "unit_price_tender": 3200.0,
+        "total_tender": 12800.0,
+        "market_price": 363.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20%D0%B4%D0%B8%D1%84%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F/%D1%81%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D0%B0%20%D0%98%D0%92%D0%94&how=aprice",
+        "profit_pct": 781.5
+      },
+      {
+        "name": "Агар Сабуро с декстрозой для культивирования грибов питательная среда ИВД",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 3513.33,
+        "total_tender": 3513.33,
+        "market_price": 177.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20%D0%A1%D0%B0%D0%B1%D1%83%D1%80%D0%BE%20%D0%B4%D0%B5%D0%BA%D1%81%D1%82%D1%80%D0%BE%D0%B7%D0%BE%D0%B9%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%B3%D1%80%D0%B8%D0%B1%D0%BE&how=aprice",
+        "profit_pct": 1884.9
+      },
+      {
+        "name": "Агар с эозином и метиленовым синим для Enterobacteriaciae питательная среда ИВД",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 3605.0,
+        "total_tender": 3605.0,
+        "market_price": 122.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20%D1%8D%D0%BE%D0%B7%D0%B8%D0%BD%D0%BE%D0%BC%20%D0%BC%D0%B5%D1%82%D0%B8%D0%BB%D0%B5%D0%BD%D0%BE%D0%B2%D1%8B%D0%BC%20%D1%81%D0%B8%D0%BD%D0%B8%D0%BC%20Enterobacteriaciae&how=aprice",
+        "profit_pct": 2854.9
+      },
+      {
+        "name": "Среды готовые питательные для выращивания микроорганизмов",
+        "quantity": 2.0,
+        "unit": "Штука",
+        "unit_price_tender": 2113.33,
+        "total_tender": 4226.66,
+        "market_price": 104.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%A1%D1%80%D0%B5%D0%B4%D1%8B%20%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%B2%D1%8B%D1%80%D0%B0%D1%89%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC%D0%BE%D0%B2&how=aprice",
+        "profit_pct": 1932.0
+      },
+      {
+        "name": "Агар для Enterobacteriaceae питательная среда ИВД",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 2225.0,
+        "total_tender": 2225.0,
+        "market_price": 538.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20Enterobacteriaceae%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D0%B0%20%D0%98%D0%92%D0%94&how=aprice",
+        "profit_pct": 313.6
+      },
+      {
+        "name": "Агар для Enterobacteriaceae питательная среда ИВД",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 2038.67,
+        "total_tender": 2038.67,
+        "market_price": 538.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20Enterobacteriaceae%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D0%B0%20%D0%98%D0%92%D0%94&how=aprice",
+        "profit_pct": 278.9
+      },
+      {
+        "name": "Агар дифференциальная/селективная питательная среда ИВД",
+        "quantity": 1.0,
+        "unit": "Штука",
+        "unit_price_tender": 6117.0,
+        "total_tender": 6117.0,
+        "market_price": 539.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%B3%D0%B0%D1%80%20%D0%B4%D0%B8%D1%84%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F/%D1%81%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%81%D1%80%D0%B5%D0%B4%D0%B0%20%D0%98%D0%92%D0%94&how=aprice",
+        "profit_pct": 1034.9
+      },
+      {
+        "name": "Бульон забуференная пептонная вода для Salmonella spp. питательная среда ИВД",
+        "quantity": 5.0,
+        "unit": "Штука",
+        "unit_price_tender": 1505.0,
+        "total_tender": 7525.0,
+        "market_price": 1113.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%91%D1%83%D0%BB%D1%8C%D0%BE%D0%BD%20%D0%B7%D0%B0%D0%B1%D1%83%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B5%D0%BF%D1%82%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%BE%D0%B4%D0%B0%20Salmonella&how=aprice",
+        "profit_pct": 35.2
+      }
+    ],
+    "profit_pct": 388.4
+  },
+  {
+    "tender_id": "0122200001026000137",
+    "tender_name": "Поставка мониторов, подключаемых к компьютеру",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/zk20/view/common-info.html?regNumber=0122200001026000137",
+    "tender_total": 75760.0,
+    "items": [
+      {
+        "name": "Монитор, подключаемый к компьютеру",
+        "quantity": 4.0,
+        "unit": "Штука",
+        "unit_price_tender": 18940.0,
+        "total_tender": 75760.0,
+        "market_price": 904.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9C%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%2C%20%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D1%83&how=aprice",
+        "profit_pct": 1995.1
+      }
+    ],
+    "profit_pct": 1995.1
+  },
+  {
+    "tender_id": "0172200005926000013",
+    "tender_name": "Поставка коробов архивных Комитету по градостроительству и архитектуре для обеспечения нужд Санкт-Петербурга",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0172200005926000013",
+    "tender_total": 66837.5,
+    "items": [
+      {
+        "name": "Коробка (короб) из гофрированного материала",
+        "quantity": 250.0,
+        "unit": "Штука",
+        "unit_price_tender": 267.35,
+        "total_tender": 66837.5,
+        "market_price": 66.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%28%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%29%20%D0%B3%D0%BE%D1%84%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0&how=aprice",
+        "profit_pct": 305.1
+      }
+    ],
+    "profit_pct": 305.1
+  },
+  {
+    "tender_id": "0124100004526000021",
+    "tender_name": "Поставка аккумуляторных батарей и элементов питания (в сфере ИКТ)",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0124100004526000021",
+    "tender_total": 12000.0,
+    "items": [
+      {
+        "name": "Аккумуляторная батарея",
+        "quantity": 30.0,
+        "unit": "Штука",
+        "unit_price_tender": 290.0,
+        "total_tender": 8700.0,
+        "market_price": 89.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%90%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D0%B1%D0%B0%D1%82%D0%B0%D1%80%D0%B5%D1%8F&how=aprice",
+        "profit_pct": 225.8
+      },
+      {
+        "name": "Элемент питания для ПЭВМ",
+        "quantity": 50.0,
+        "unit": "Штука",
+        "unit_price_tender": 55.0,
+        "total_tender": 2750.0,
+        "market_price": 74.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%AD%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%20%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%9F%D0%AD%D0%92%D0%9C&how=aprice",
+        "profit_pct": -25.7
+      },
+      {
+        "name": "Элемент питания для ноутбука",
+        "quantity": 10.0,
+        "unit": "Штука",
+        "unit_price_tender": 55.0,
+        "total_tender": 550.0,
+        "market_price": 61.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%AD%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%20%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA%D0%B0&how=aprice",
+        "profit_pct": -9.8
+      }
+    ],
+    "profit_pct": 71.9
+  },
+  {
+    "tender_id": "0372200277026000008",
+    "tender_name": "Поставка хозяйственных товаров в 2026 г.",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0372200277026000008",
+    "tender_total": 23214.0,
+    "items": [
+      {
+        "name": "Мешок полимерный",
+        "quantity": 200.0,
+        "unit": "Рулон",
+        "unit_price_tender": 34.74,
+        "total_tender": 6948.0,
+        "market_price": 21.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9C%D0%B5%D1%88%D0%BE%D0%BA%20%D0%BF%D0%BE%D0%BB%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D1%8B%D0%B9&how=aprice",
+        "profit_pct": 65.4
+      },
+      {
+        "name": "Мешок полимерный",
+        "quantity": 200.0,
+        "unit": "Рулон",
+        "unit_price_tender": 81.33,
+        "total_tender": 16266.0,
+        "market_price": 21.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%9C%D0%B5%D1%88%D0%BE%D0%BA%20%D0%BF%D0%BE%D0%BB%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D1%8B%D0%B9&how=aprice",
+        "profit_pct": 287.3
+      }
+    ],
+    "profit_pct": 176.4
+  },
+  {
+    "tender_id": "0119200000126010867",
+    "tender_name": "ЭА-№-11528/26 « Поставка лекарственных препаратов (БРОМДИГИДРОХЛОРФЕНИЛБЕНЗОДИАЗЕПИН, ТАБЛЕТКИ, 0,5 мг)»",
+    "tender_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0119200000126010867",
+    "tender_total": 60601.5,
+    "items": [
+      {
+        "name": "ЭА-№-11528/26 лекарственных препарато (БРОМДИГИДРОХЛОРФЕНИЛБЕНЗОДИАЗЕПИН, ТАБЛЕТКИ,",
+        "quantity": 1.0,
+        "unit": "шт",
+        "unit_price_tender": 60601.5,
+        "total_tender": 60601.5,
+        "market_price": 54.0,
+        "market_source": "Yandex Market",
+        "market_url": "https://market.yandex.ru/search?text=%D0%AD%D0%90-%E2%84%96-11528/26%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BF%D1%80%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BE%20%28%D0%91%D0%A0%D0%9E%D0%9C%D0%94%D0%98%D0%93%D0%98%D0%94%D0%A0%D0%9E%D0%A5%D0%9B%D0%9E%D0%A0%D0%A4%D0%95%D0%9D%D0%98%D0%9B%D0%91%D0%95%D0%9D%D0%97%D0%9E%D0%94%D0%98%D0%90%D0%97%D0%95%D0%9F%D0%98%D0%9D%2C%20%D0%A2%D0%90%D0%91%D0%9B%D0%95%D0%A2%D0%9A%D0%98%2C&how=aprice",
+        "profit_pct": 112125.0
+      }
+    ],
+    "profit_pct": 112125.0
+  }
+]
